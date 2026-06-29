@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pandas
+matplotlib
+breizhcrops
+h5py
+scikit-learn
+tqdm
