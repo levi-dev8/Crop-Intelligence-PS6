@@ -169,4 +169,4 @@ Current Test Accuracy
 
 # Acknowledgements
 
-This project builds upon the BreizhCrops dataset and TempCNN implementation. Additional modules for crop classification, vegetation index computation, moisture stress estimation, and irrigation decision support were developed for the Iron Hack2Skill PS-6 project.
+This project builds upon the BreizhCrops dataset and TempCNN implementation. Additional modules for crop classification, vegetation index computation, moisture stress estimation, and irrigation decision support.
